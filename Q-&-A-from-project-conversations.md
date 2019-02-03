@@ -1,5 +1,3 @@
-Q & A from project conversations
-
 COMMAND.COM
 
 https://github.com/roelandjansen/pcmos386v501/issues/36#issuecomment-456577387
