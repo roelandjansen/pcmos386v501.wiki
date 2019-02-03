@@ -1,4 +1,4 @@
-Items to remember from project conversations
+Items of note from project conversations
 
 https://github.com/roelandjansen/pcmos386v501/pull/54#issuecomment-460006271
 https://github.com/roelandjansen/pcmos386v501/pull/54#issuecomment-460016015
