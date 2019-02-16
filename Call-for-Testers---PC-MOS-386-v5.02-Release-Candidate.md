@@ -20,4 +20,6 @@ I am still working some bugs out of my build process, but I was able to get this
 
 I will keep any release candidates in my branch for now as I am still working on them and don't want to inflate Roeland's repo with test images.
 
-Feel free to reach out to me if you have any questions, find any issues, etc.  **Feedback is welcome and appreciated!**
+Feel free to reach out to me if you have any questions, find any issues, etc.  
+
+**Feedback is welcome and appreciated!**
