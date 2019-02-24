@@ -4,5 +4,5 @@ What The-Grue is working on:
 * v5.02 Release Candidate
    * Bootable CD-ROM
    * New Memory Manager
-   * CD Driver - CDLINK
+   * CD Driver - CDLINK (See #77)
 * v5.03 Additional Features Roadmap
