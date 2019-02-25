@@ -6,7 +6,11 @@ I also have a bootable CD version available, but it is kind of buggy at the mome
 
 [MOS 5.02 Release Candidate 1 Bootable CDROM](https://github.com/the-grue/pcmos386v501/blob/v502/IMAGES/v502/mos502rc1.iso)
 
-I have made it as close to the original distribution as far as included files, look and feel, and distribution on media.
+And a first crack at a Live CD version:
+
+[MOS 5.02 Release Candidate 1 Live CD](https://github.com/the-grue/pcmos386v501/blob/v502/IMAGES/v502/mosv502livecd.iso.bz2)
+
+I have made them as close to the original distribution as far as included files, look and feel, and distribution on media.
 
 **New features include:**
 
@@ -23,6 +27,8 @@ I have made it as close to the original distribution as far as included files, l
 **NEW 2/24 - Bootable CD-ROM .iso:**  Has some issues, because some components of the install process assume the media is writable.  I am working on resolving this.
 
 **NEW 2/24 - CDLINK builds and works:**  I have updated the floppy image to include a working CDLINK driver.  It has the same contents as the CDROM.
+
+**NEW 2/25 - Live CD:**  Bootable Live CD that includes the majority of the repo.
 
 I am still working some bugs out of my build process, but I was able to get this entire RC to build from PC-MOS itself, which is encouraging.
 
