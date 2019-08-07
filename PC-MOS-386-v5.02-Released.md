@@ -14,4 +14,4 @@
 
 **Feedback is welcome and appreciated!**
 
-**Please direct bug reports, issues, or feature requests to the "Issues" section of the repo.
+**Please direct bug reports, issues, or feature requests to the "Issues" section of the repo.**
