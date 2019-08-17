@@ -9,3 +9,7 @@
 * Replacement Make, other tools
 
 * Travis-ci integration for automatic build test on every push or PR
+
+* Remove 60 minute demo code from MOS kernel
+
+* Remove 30 minute demo code from CDLINK driver
