@@ -10,8 +10,9 @@
 
 * Travis-ci integration for automatic build test on every push or PR
 
-* Remove 60 minute demo code from MOS kernel
 
 **Completed post v5.02 release**
 
 * Remove 30 minute demo code from CDLINK driver (Done under pull request #91)
+
+* Remove 60 minute demo code from MOS kernel (Done under pull request #91)
