@@ -12,4 +12,6 @@
 
 * Remove 60 minute demo code from MOS kernel
 
-* Remove 30 minute demo code from CDLINK driver
+**Completed post v5.02 release**
+
+* Remove 30 minute demo code from CDLINK driver (Done under pull request #91)
